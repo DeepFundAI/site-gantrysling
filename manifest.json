@@ -1,0 +1,19 @@
+{
+  "name": "GantrySling",
+  "short_name": "GantrySling",
+  "version": "1.0.1",
+  "author": "DeepFundAI",
+  "copyright": "© 2026 DeepFundAI · Original Work. All Rights Reserved. Unauthorized mirroring or redistribution prohibited.",
+  "description": "Play GantrySling free in browser. Time gantry crane pendulum releases, bank off steel fenders, break rusted hatches, and race daily shift offsets.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#08131E",
+  "theme_color": "#0F1E2E",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
